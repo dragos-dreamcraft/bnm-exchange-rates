@@ -1,0 +1,12 @@
+{
+  "title": "Moldovan Leu (MDL) Official Exchange Rates",
+  "subtitle": "Daily National Bank of Moldova rates since 2021, 42 currencies",
+  "id": "INSERT_KAGGLE_USERNAME/moldovan-leu-official-exchange-rates",
+  "licenses": [{ "name": "CC-BY-4.0" }],
+  "keywords": ["currencies and foreign exchange", "finance", "time series analysis", "europe"],
+  "resources": [
+    { "path": "rates_long.csv", "description": "One row per day and currency: date, currency, mdl_per_unit (lei for one unit)" },
+    { "path": "rates_wide.csv", "description": "One row per day, one column per currency" },
+    { "path": "monthly_averages.csv", "description": "Average, minimum and maximum per month and currency; complete = every day of the month is present" }
+  ]
+}
