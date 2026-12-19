@@ -4,6 +4,7 @@ Official daily exchange rates of the Moldovan leu, set by the National Bank of M
 2,179 days from 1 January 2021 to 19 December 2026, 42 currencies, no missing dates.
 
 Look up one day in a browser, in Romanian, Russian or English: [bancnota.com/en/rates/archive](https://bancnota.com/en/rates/archive).
+The same files are on [Kaggle](https://www.kaggle.com/datasets/dragoresetnic/moldovan-leu-mdl-official-exchange-rates).
 
 ## Files
 
