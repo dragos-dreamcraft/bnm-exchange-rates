@@ -43,4 +43,4 @@ Source: National Bank of Moldova ([bnm.md](https://www.bnm.md/en/official_exchan
 currency, and the monthly figures were calculated from the daily ones.
 
 This dataset is published under the same licence. Please credit: *National Bank of Moldova, processed by
-[Bancnota](https://bancnota.com)*. Not affiliated with the National Bank of Moldova. Provided as is, without warranty.
+[Bancnota](https://bancnota.com)*. Bancnota is made by [Ambre Group](https://ambregroup.eu). Not affiliated with the National Bank of Moldova. Provided as is, without warranty.
