@@ -1,0 +1,24 @@
+{
+  "upload_type": "dataset",
+  "title": "Moldovan leu (MDL) official exchange rates, daily since 2021",
+  "description": "<p>Official daily exchange rates of the Moldovan leu (MDL), set by the National Bank of Moldova (BNM), in plain CSV, from 1 January 2021. Every rate is for one unit of currency, every calendar day is present, and the monthly averages, minimums and maximums are calculated from the daily rates.</p><p>Live files, updated every day, are on the open data page: <a href=\"https://bancnota.com/en/rates/data\">bancnota.com/en/rates/data</a>.</p><p>Please credit: National Bank of Moldova, processed by Bancnota. Bancnota is made by Ambre Group. Not affiliated with the National Bank of Moldova.</p>",
+  "creators": [{ "name": "Ambre Group S.R.L." }],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "exchange rates",
+    "official exchange rates",
+    "Moldovan leu",
+    "MDL",
+    "Moldova",
+    "National Bank of Moldova",
+    "BNM",
+    "foreign exchange",
+    "currencies",
+    "time series",
+    "open data"
+  ],
+  "related_identifiers": [
+    { "identifier": "https://bancnota.com/en/rates/data", "relation": "isSupplementTo", "resource_type": "dataset" },
+    { "identifier": "https://www.bnm.md/en/content/official-exchange-rates", "relation": "isDerivedFrom", "resource_type": "dataset" }
+  ]
+}

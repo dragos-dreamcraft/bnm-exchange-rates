@@ -5,6 +5,7 @@ Official daily exchange rates of the Moldovan leu, set by the National Bank of M
 
 Look up one day in a browser, in Romanian, Russian or English: [bancnota.com/en/rates/archive](https://bancnota.com/en/rates/archive).
 The same files are on [Kaggle](https://www.kaggle.com/datasets/dragoresetnic/moldovan-leu-mdl-official-exchange-rates).
+Live files, updated every day, are on the open data page: [bancnota.com/en/rates/data](https://bancnota.com/en/rates/data).
 
 ## Files
 
@@ -36,11 +37,17 @@ rates["EUR"].plot()
 This is a snapshot. Files that are updated every day: `https://bancnota.com/curs/eur.csv` (any currency code in lower
 case). To rebuild `data/` from them, run `python3 build.py`.
 
+## How to cite
+
+Please credit: *National Bank of Moldova, processed by [Bancnota](https://bancnota.com)*.
+
+For a full reference, use [CITATION.cff](CITATION.cff). On GitHub, **Cite this repository** turns it into APA or BibTeX.
+
 ## Source and licence
 
 Source: National Bank of Moldova ([bnm.md](https://www.bnm.md/en/official_exchange_rates)), data under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). **The data was processed:** values were converted to one unit of
 currency, and the monthly figures were calculated from the daily ones.
 
-This dataset is published under the same licence. Please credit: *National Bank of Moldova, processed by
-[Bancnota](https://bancnota.com)*. Bancnota is made by [Ambre Group](https://ambregroup.eu). Not affiliated with the National Bank of Moldova. Provided as is, without warranty.
+This dataset is published under the same licence. The full text is in [LICENSE](LICENSE). The script `build.py` may be
+used under the same terms. Bancnota is made by [Ambre Group](https://ambregroup.eu). Not affiliated with the National Bank of Moldova. Provided as is, without warranty.
